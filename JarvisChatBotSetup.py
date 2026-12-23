@@ -17,7 +17,7 @@ from langchain_core.messages.utils import (
 )
 from typing_extensions import TypedDict
 
-
+#Just to check a change on GITHUB :)
 DB_URL = os.getenv("POSTGRES_URI")
 search_tool = TavilySearch()
 tools = [search_tool]
