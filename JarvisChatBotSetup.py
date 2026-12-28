@@ -202,3 +202,4 @@ if __name__ == "__main__":
     finally:
         pool.close()
         print("\nDatabase connection pool closed.")
+        
